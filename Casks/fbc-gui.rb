@@ -1,11 +1,11 @@
 cask "fbc-gui" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.18.320"
-  sha256 arm:   "ea1f0de67051b48a4ccfcd410a0e1e92a56786b94d24d0e57d5d01043fc19d5c",
-         intel: "2507ccb29d60d57576e44538a5f2b452cba9db6885058157d81903a11fe4e7c5"
+  version "2.19.385"
+  sha256 arm:   "625c7ee0de412dbf222488ceae224607903675b52b2d796462dc51862a6029fb",
+         intel: "c6bcfd4624cb2bb9c3cba7d2ea9d23ad2a0b369f1791ebe1f35d362e1323aa22"
 
-  url "https://github.com/PDykun/fbc-gui/releases/download/v2.18/FBC_GUI_v2.18_macos_#{arch}.dmg",
+  url "https://github.com/PDykun/fbc-gui/releases/download/v2.19/FBC_GUI_v2.19_macos_#{arch}.dmg",
       verified: "github.com/PDykun/fbc-gui/"
   name "FBC GUI"
   desc "Desktop FB2/EPUB/MOBI converter, visual CSS & E Ink studio, INPX library and e-reader hub"
